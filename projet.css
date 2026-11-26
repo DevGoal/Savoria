@@ -195,5 +195,14 @@ hr{
         margin: 0 0 16px;
     }
 
+/* Enlève la grosse ombre sur mobile */
+a {
+  -webkit-tap-highlight-color: transparent;
+}
 
+nav a:active, nav a:focus {
+  box-shadow: none !important;
+  outline: none !important;
+  background: transparent !important;
+}
 }
