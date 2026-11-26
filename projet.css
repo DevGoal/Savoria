@@ -173,27 +173,12 @@ hr{
         width: 300px;
         
     }
-     .présentation {
-     aspect-ratio: auto;
-     min-height: 620px;
-     padding: 20px;
-     box-sizing: border-box;
-     background-color: #f2e8d7;
-     background-image: 
-     linear-gradient(180deg, #f2e8d7 0%, #f2e8d7 48%, transparent 70%),
-     url("images/cocktail-bissap[1].jpg");
-     background-size: cover, auto 55%;
-     background-position: center right;
-     background-repeat: no-repeat;
-    }
-    .présentation h2{
-        font-size: 2rem;
-        margin: 0 0 12px;
-    }
-    .présentation p{
-        font-size: 1rem;
-        margin: 0 0 16px;
-    }
+     . présentation{
+    background-image: url('images/7fd5bb5cdc861b4b044b6e9770d66fb8 (1).jpg');
+    background-size: cover;
+    background-position: center;
+  }
+
 
 /* Enlève la grosse ombre sur mobile */
 a {
