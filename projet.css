@@ -1,0 +1,199 @@
+
+
+header{
+ display: flex;
+ justify-content: center;
+ 
+ gap: 120px;
+}
+h1{
+    font-size: 3em;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    gap: 180px;
+    padding-top: 28px;
+}
+
+
+a{display: flex;
+    padding-top: 35px;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    aspect-ratio: 4/3;
+    
+
+} 
+figure{
+    border: solid 1px;
+    border-radius: 12px;
+background-color: #FFF;
+    padding: 10px;
+}
+
+.plats{
+    align-items: center;
+    justify-content: center;
+display: grid;
+grid-template-columns: repeat(4,1fr);
+
+gap: 20px;
+}
+
+   
+   article{
+        text-align: center;
+    }
+    button{
+        width: 6rem;
+        height: 2.5rem;
+        border-radius: 25px;
+        color: black;
+        border: none;
+        
+
+    }
+    .but{
+        display: flex;
+        justify-content: center;
+    
+        gap: 30px;
+    }
+    footer{
+        text-align: center;
+        color: black;
+        
+    }
+    body{
+        background-color: #FBF6ED;
+    }
+    h1,h2,h3,h4{
+        color: #1E1814;
+    }
+.commande{
+    background-color:  #6feb9f;
+    color: black;
+    width: 15rem;
+    border-radius: 5px;
+    
+
+}
+.commander{
+    background-color: #6feb9f;
+    color: white;
+}
+h4,p{
+    font-size: 1.5rem;
+}
+
+
+    .présentation {
+        display: flex;
+        flex-direction: column;
+  min-height: 260px;
+  aspect-ratio: 1.92/ 1;
+  border-radius: 22px;
+  overflow: hidden;
+
+  background-image:
+    linear-gradient(90deg, #f2e8d7 0%, #f2e8d7 35%, transparent 70%),
+    url("images/cocktail-bissap[1].jpg");
+  background-size: cover;
+  background-position: center right;
+}
+h2{
+    font-size: 3em;
+}
+.big{
+    font-size: 2em;
+}
+.me{
+    text-align: center;
+   
+}
+hr{
+        width: 700px;
+        border: none;
+        height: 1px;
+        background-color: #1E1814;
+    }
+
+@media( max-width: 750px){
+    .plats{
+    align-items: center;
+    justify-content: center;
+display: flex;
+flex-direction: column;
+
+gap: 20px;
+}
+
+ header{
+    display: block;
+    margin-bottom: 10px;
+
+    
+ }
+nav{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 10px;
+    
+}
+
+h1{
+    font-size: 3rem;
+    text-align: center;
+
+}
+
+ 
+body{
+    
+    overflow-x: hidden;
+    max-width: 1700px;
+    
+}
+.commande{
+    margin-left: 10px;
+}
+
+h4,p{
+    font-size: 1rem;
+}
+hr{
+        width: 300px;
+        
+    }
+     .présentation {
+     aspect-ratio: auto;
+     min-height: 620px;
+     padding: 20px;
+     box-sizing: border-box;
+     background-color: #f2e8d7;
+     background-image: 
+     linear-gradient(180deg, #f2e8d7 0%, #f2e8d7 48%, transparent 70%),
+     url("images/cocktail-bissap[1].jpg");
+     background-size: cover, auto 55%;
+     background-position: center right;
+     background-repeat: no-repeat;
+    }
+    .présentation h2{
+        font-size: 2rem;
+        margin: 0 0 12px;
+    }
+    .présentation p{
+        font-size: 1rem;
+        margin: 0 0 16px;
+    }
+
+
+}
